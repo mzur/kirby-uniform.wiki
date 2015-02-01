@@ -1,0 +1,13 @@
+# Welcome to the Uniform wiki!
+
+## Upgrade guide
+
+This guide shows how to upgrade from v1 (`kirby-contact-form`) to the more powerful and versatile v2 (`uniform`).
+
+To the guide.
+
+## Actions
+
+Here the available Uniform actions are described so the readme file won't get too big as more and more actions are added.
+
+- email
