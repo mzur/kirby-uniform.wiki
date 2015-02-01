@@ -4,7 +4,7 @@
 
 This guide shows how to upgrade from v1 (`kirby-contact-form`) to the more powerful and versatile v2 (`uniform`).
 
-To the guide.
+[To the guide](https://github.com/mzur/kirby-contact-form/wiki/Upgrade-guide)
 
 ## Actions
 
