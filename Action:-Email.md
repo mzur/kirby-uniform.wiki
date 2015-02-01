@@ -1,5 +1,3 @@
-# Email action
-
 This action can send the form data by email. In its simplest form it just appends all form fields in `name: value` pairs as plain text. But it can use a snippet to build the email, too. You can also define custom email services for the Kirby Toolkit [email function](http://getkirby.com/docs/cheatsheet/helpers/email) to send e.g. HTML emails.
 
 If you like to use email templates, put those snippets from the `snippets` directory of this repo that you like to use to `site/snippets/` (or create your own snippets).
