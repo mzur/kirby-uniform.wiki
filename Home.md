@@ -10,4 +10,4 @@ To the guide.
 
 Here the available Uniform actions are described so the readme file won't get too big as more and more actions are added.
 
-- email
+- [email](https://github.com/mzur/kirby-contact-form/wiki/Action:-Email)
