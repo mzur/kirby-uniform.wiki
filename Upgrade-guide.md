@@ -1,5 +1,3 @@
-# Upgrade guide
-
 This guide shows all the steps for upgrading from **v1** to **v2**.
 
 1. Replace `site/plugins/sendform/` by the `uniform/` directory of this repo.
