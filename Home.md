@@ -10,3 +10,4 @@ Here the available Uniform actions are described so the readme file won't get to
 
 - [email](https://github.com/mzur/kirby-contact-form/wiki/Action:-Email)
 - [log](https://github.com/mzur/kirby-contact-form/wiki/Action:-Log)
+- [login](https://github.com/mzur/kirby-uniform/wiki/Action:-Login)
