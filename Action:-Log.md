@@ -1,0 +1,25 @@
+This action simply puts the form data of every successful form submission to a log file.
+
+Example action array:
+
+```php
+array(
+   '_action' => 'log',
+   'file'    => './reservation-form.log'
+),
+```
+
+Example log entry:
+
+```
+[2015-04-11T09:16:18+00:00] 127.0.0.1 Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:37.0) Gecko/20100101 Firefox/37.0
+name: Joe User
+_from: joe@user.com
+message: This is a test submission.
+```
+
+## Options
+
+### file (required)
+
+The path to the file the log should be written to. Every new entry is appended to this file. If you use a relative path (`./`) it will be relative to the directory of Kirby's `index.php`. If the file doesn't exist, it will be created **but it will fail if the directory doesn't exist** so the directory has to be created manually.
