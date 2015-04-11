@@ -22,7 +22,6 @@ return function($site, $pages, $page) {
          'actions' => array(
             array(
                '_action'  => 'login',
-               'site'     => $site,
                'redirect' => $redirect,
             )
          )
@@ -56,10 +55,6 @@ Example template:
 
 ## Options
 
-### site (required)
-
-The `$site` object of the controller, which needs to be passed on to the action since it can't access it by default.
-
 ### redirect
 
-Optional redirect URL for redirecting the user after a successful login.
+Redirect URL for redirecting the user after a successful login. If none is given, the user stays on the login page with a success message.
