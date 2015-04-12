@@ -9,5 +9,7 @@ This guide shows how to upgrade from v1 (`kirby-contact-form`) to the more power
 Here the available Uniform actions are described so the readme file won't get too big as more and more actions are added.
 
 - [email](https://github.com/mzur/kirby-contact-form/wiki/Action:-Email)
+- [email-select](https://github.com/mzur/kirby-uniform/wiki/Action:-Email-select)
 - [log](https://github.com/mzur/kirby-contact-form/wiki/Action:-Log)
 - [login](https://github.com/mzur/kirby-uniform/wiki/Action:-Login)
+- [webhook](https://github.com/mzur/kirby-uniform/wiki/Action:-Webhook)
