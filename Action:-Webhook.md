@@ -1,4 +1,4 @@
-This action can call a remote webhook url and send the form data to it. @mzur
+This action can call a remote webhook url and send the form data to it.
 
 Example controller:
 
