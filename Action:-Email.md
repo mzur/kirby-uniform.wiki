@@ -30,7 +30,7 @@ The subject can contain form data, too. For example if the subject should contai
 
 ### snippet
 
-The name of the email snippet to use from the `site/snippets/` directory of your site. See the `snippets` directory of this repo for example snippets. If you like to write your own snippet, you can use the `$form` array containing all the data of the form field including the 'special' properties like `_subject` that all start with a `_`, as well as the `$options` array containing all the valid options of the action array (the parsed dynamic subject for example).
+The name of the email snippet to use from the `site/snippets/` directory of your site. See the `snippets` directory of this repo for example snippets. If you like to write your own snippet, you can use the `$form` array (it's a simple array, not the form object!) containing all the data of the form field including the 'special' properties like `_subject` that all start with a `_`, as well as the `$options` array containing all the valid options of the action array (the parsed dynamic subject for example).
 
 ### service
 
