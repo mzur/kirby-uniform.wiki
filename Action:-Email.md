@@ -39,3 +39,7 @@ The name of the email service to use; default is `mail`. If you use another emai
 ### service-options
 
 An array of options to pass along to the email service. This will be the `$email->options` array you can access in a custom email service. Or if you use the `amazon` service, for example, you need to provide the `key`, `secret` and `host` in this array.
+
+### receive-copy
+
+Set to `false` to disable the receive copy functionality of this email action. This is useful if you use multiple email actions in a row and don't want the user to receive a email copy once _for each_ action. Default is `true`.
