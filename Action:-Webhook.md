@@ -60,4 +60,4 @@ An array of form field names that should *not* be sent to the webhook. Any form 
 
 ### json
 
-Send the data as JSON. Default is `false`, which will result in the data being sent as `application/x-www-form-urlencoded`.
+Set to `true` to send the data as JSON. Default is `false`, which will result in the data being sent as `application/x-www-form-urlencoded`.
