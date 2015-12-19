@@ -57,3 +57,7 @@ An array of form field names that should be sent to the webhook. Any form field 
 ### except
 
 An array of form field names that should *not* be sent to the webhook. Any form field *not* present in this array will be sent to the webhook. This does not affect the data fields manually given in the `data` parameter. If the `only` array is specified, this option will be ignored.
+
+### json
+
+Send the data as JSON. Default is `false`, which will result in the data being sent as `application/x-www-form-urlencoded`.
