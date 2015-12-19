@@ -23,3 +23,7 @@ message: This is a test submission.
 ### file (required)
 
 The path to the file the log should be written to. Every new entry is appended to this file. If you use a relative path (`./`) it will be relative to the directory of Kirby's `index.php`. If the file doesn't exist, it will be created **but it will fail if the directory doesn't exist** so the directory has to be created manually.
+
+### snippet
+
+Name of a snippet to use for each log entry. In the snippet, the `$form` and `$actionOptions` arrays are available. The `$form` array contains all form fields and the `$actionOptions` array is the action array of this log action. If no snippet is specified, the default entry format is used (see above).
