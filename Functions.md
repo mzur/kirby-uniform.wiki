@@ -38,6 +38,22 @@ Returns `true` if the field was in the list of required fields. Returns `false` 
 
 Returns the current session token of this form.
 
+### id()
+
+Returns the ID of the form
+
+### options($key = null)
+
+`$key`: (optional) Key of a specific option to return. If null, all options are returned.
+
+Returns the options (array) of the form.
+
+### removeField($key)
+
+`$key`: Form field name
+
+Remove a form field from the form.
+
 ### successful($action = false)
 
 `$action`: (optional) the index of the action in the actions array or `'_uniform'`.
