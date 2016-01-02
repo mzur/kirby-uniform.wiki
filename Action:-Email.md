@@ -30,6 +30,10 @@ The subject can contain form data, too. For example if the subject should contai
 
 This does not work with [array form fields](http://stackoverflow.com/a/1978788/1796523).
 
+### replyTo
+
+Set a fixed email address as `replyTo` of the sent email instead of the default address of the `_from` form field.
+
 ### snippet
 
 The name of the email snippet to use from the `site/snippets/` directory of your site. See the `snippets` directory of this repo for example snippets. If you like to write your own snippet, you can use the `$form` array (it's a simple array, not the form object!) containing all the data of the form field including the 'special' properties like `_subject` that all start with a `_`, as well as the `$options` array containing all the valid options of the action array (the parsed dynamic subject for example).
