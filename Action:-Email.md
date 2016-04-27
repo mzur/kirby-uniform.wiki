@@ -49,3 +49,7 @@ An array of options to pass along to the email service. This will be the `$email
 ### receive-copy
 
 Set to `false` to disable the receive copy functionality of this email action. This is useful if you use multiple email actions in a row and don't want the user to receive an email copy once _for each_ action. Default is `true`.
+
+### params
+
+Here you can add data that should be passed on to the email snippet. In the snippet, it can be accessed as `$options['params']`.
