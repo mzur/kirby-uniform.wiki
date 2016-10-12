@@ -43,7 +43,7 @@ The [form in the template](https://github.com/mzur/kirby-uniform#basic) then has
 </select>
 ```
 
-Besides a select field, radio buttons could be used as well (check [these](https://skedgo.com/contact) out, made by [@mattanddesign](https://github.com/mattanddesign)).
+Besides a select field, radio buttons could be used as well.
 
 ## Options
 
